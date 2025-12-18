@@ -1,0 +1,462 @@
+{
+    "global_delay": 0.23,
+    "multi_hotkey": "",
+    "groups": [
+        {
+            "name": "Lanche",
+            "hotkey": "",
+            "use_global_delay": true,
+            "delay": 1.0,
+            "keys": [
+                {
+                    "key": "1",
+                    "repeats": 4
+                },
+                {
+                    "key": "3",
+                    "repeats": 4
+                },
+                {
+                    "key": "4",
+                    "repeats": 4
+                },
+                {
+                    "key": "2",
+                    "repeats": 4
+                },
+                {
+                    "key": "a",
+                    "repeats": 1
+                },
+                {
+                    "key": "s",
+                    "repeats": 1
+                },
+                {
+                    "key": "d",
+                    "repeats": 1
+                },
+                {
+                    "key": "f",
+                    "repeats": 1
+                }
+            ],
+            "selected": false,
+            "loop_enabled": false
+        },
+        {
+            "name": "Pizza",
+            "hotkey": "",
+            "use_global_delay": true,
+            "delay": 1.0,
+            "keys": [
+                {
+                    "key": "5",
+                    "repeats": 2
+                },
+                {
+                    "key": "6",
+                    "repeats": 2
+                },
+                {
+                    "key": "5",
+                    "repeats": 1
+                },
+                {
+                    "key": "6",
+                    "repeats": 1
+                },
+                {
+                    "key": "7",
+                    "repeats": 1
+                },
+                {
+                    "key": "8",
+                    "repeats": 1
+                }
+            ],
+            "selected": false,
+            "loop_enabled": false
+        },
+        {
+            "name": "Batata e Frango",
+            "hotkey": "f3",
+            "use_global_delay": true,
+            "delay": 1.0,
+            "keys": [
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                },
+                {
+                    "key": "q",
+                    "repeats": 2
+                },
+                {
+                    "key": "w",
+                    "repeats": 2
+                },
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                },
+                {
+                    "key": "q",
+                    "repeats": 3
+                },
+                {
+                    "key": "w",
+                    "repeats": 3
+                }
+            ],
+            "selected": false,
+            "loop_enabled": false
+        },
+        {
+            "name": "Refri",
+            "hotkey": "f4",
+            "use_global_delay": true,
+            "delay": 1.0,
+            "keys": [
+                {
+                    "key": "E",
+                    "repeats": 4
+                }
+            ],
+            "selected": false,
+            "loop_enabled": false
+        },
+        {
+            "name": "Sorvete",
+            "hotkey": "f5",
+            "use_global_delay": true,
+            "delay": 1.0,
+            "keys": [
+                {
+                    "key": "R",
+                    "repeats": 4
+                }
+            ],
+            "selected": false,
+            "loop_enabled": false
+        },
+        {
+            "name": "todos",
+            "hotkey": "",
+            "use_global_delay": true,
+            "delay": 1.0,
+            "keys": [
+                {
+                    "key": "1",
+                    "repeats": 4
+                },
+                {
+                    "key": "5",
+                    "repeats": 2
+                },
+                {
+                    "key": "6",
+                    "repeats": 2
+                },
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                },
+                {
+                    "key": "3",
+                    "repeats": 4
+                },
+                {
+                    "key": "4",
+                    "repeats": 4
+                },
+                {
+                    "key": "2",
+                    "repeats": 4
+                },
+                {
+                    "key": "7",
+                    "repeats": 2
+                },
+                {
+                    "key": "8",
+                    "repeats": 2
+                },
+                {
+                    "key": "q",
+                    "repeats": 1
+                },
+                {
+                    "key": "w",
+                    "repeats": 1
+                },
+                {
+                    "key": "e",
+                    "repeats": 4
+                },
+                {
+                    "key": "r",
+                    "repeats": 4
+                },
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                },
+                {
+                    "key": "a",
+                    "repeats": 1
+                },
+                {
+                    "key": "s",
+                    "repeats": 1
+                },
+                {
+                    "key": "d",
+                    "repeats": 1
+                },
+                {
+                    "key": "f",
+                    "repeats": 1
+                },
+                {
+                    "key": "q",
+                    "repeats": 1
+                },
+                {
+                    "key": "w",
+                    "repeats": 1
+                }
+            ],
+            "selected": false,
+            "loop_enabled": false
+        },
+        {
+            "name": "todos 2",
+            "hotkey": "",
+            "use_global_delay": true,
+            "delay": 1.0,
+            "keys": [
+                {
+                    "key": "5",
+                    "repeats": 2
+                },
+                {
+                    "key": "6",
+                    "repeats": 2
+                },
+                {
+                    "key": "7",
+                    "repeats": 1
+                },
+                {
+                    "key": "1",
+                    "repeats": 4
+                },
+                {
+                    "key": "3",
+                    "repeats": 4
+                },
+                {
+                    "key": "4",
+                    "repeats": 4
+                },
+                {
+                    "key": "2",
+                    "repeats": 4
+                },
+                {
+                    "key": "8",
+                    "repeats": 1
+                },
+                {
+                    "key": "7",
+                    "repeats": 1
+                },
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                },
+                {
+                    "key": "e",
+                    "repeats": 4
+                },
+                {
+                    "key": "r",
+                    "repeats": 4
+                },
+                {
+                    "key": "q",
+                    "repeats": 1
+                },
+                {
+                    "key": "w",
+                    "repeats": 1
+                },
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                },
+                {
+                    "key": "a",
+                    "repeats": 1
+                },
+                {
+                    "key": "s",
+                    "repeats": 1
+                },
+                {
+                    "key": "d",
+                    "repeats": 1
+                },
+                {
+                    "key": "f",
+                    "repeats": 1
+                },
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                }
+            ],
+            "selected": false,
+            "loop_enabled": false
+        },
+        {
+            "name": "Macro inteligênte",
+            "hotkey": "alt",
+            "use_global_delay": true,
+            "delay": 1.0,
+            "keys": [
+                {
+                    "key": "5",
+                    "repeats": 2
+                },
+                {
+                    "key": "6",
+                    "repeats": 2
+                },
+                {
+                    "key": "8",
+                    "repeats": 1
+                },
+                {
+                    "key": "5",
+                    "repeats": 1
+                },
+                {
+                    "key": "6",
+                    "repeats": 1
+                },
+                {
+                    "key": "1",
+                    "repeats": 4
+                },
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                },
+                {
+                    "key": "e",
+                    "repeats": 3
+                },
+                {
+                    "key": "r",
+                    "repeats": 3
+                },
+                {
+                    "key": "2",
+                    "repeats": 4
+                },
+                {
+                    "key": "q",
+                    "repeats": 1
+                },
+                {
+                    "key": "w",
+                    "repeats": 1
+                },
+                {
+                    "key": "9",
+                    "repeats": 1
+                },
+                {
+                    "key": "0",
+                    "repeats": 1
+                },
+                {
+                    "key": "3",
+                    "repeats": 4
+                },
+                {
+                    "key": "4",
+                    "repeats": 4
+                },
+                {
+                    "key": "a",
+                    "repeats": 1
+                },
+                {
+                    "key": "s",
+                    "repeats": 1
+                },
+                {
+                    "key": "d",
+                    "repeats": 1
+                },
+                {
+                    "key": "f",
+                    "repeats": 1
+                },
+                {
+                    "key": "q",
+                    "repeats": 1
+                },
+                {
+                    "key": "w",
+                    "repeats": 1
+                },
+                {
+                    "key": "7",
+                    "repeats": 1
+                },
+                {
+                    "key": "8",
+                    "repeats": 1
+                }
+            ],
+            "selected": true,
+            "loop_enabled": true
+        }
+    ]
+}

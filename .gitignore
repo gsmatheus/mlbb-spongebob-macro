@@ -1,0 +1,49 @@
+# CMake/Ninja build directories and files
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.ninja
+.ninja_deps
+.ninja_log
+Testing/
+install_manifest.txt
+.trae
+
+# Qt autogen
+*_autogen/
+
+# Compiled objects/binaries (Windows/MinGW)
+*.obj
+*.o
+*.dll
+*.lib
+*.exp
+*.pdb
+*.exe
+*.dll.a
+*.a
+
+# Logs and temp
+*.log
+*.tmp
+*.temp
+*.cache
+
+# IDE/editor
+.vscode/
+.vs/
+.idea/
+.clangd/
+.cache/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Python caches (if present)
+__pycache__/
+*.pyc
+.venv/
+venv/
